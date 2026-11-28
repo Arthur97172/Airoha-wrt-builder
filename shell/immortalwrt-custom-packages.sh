@@ -35,6 +35,9 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES ddns-scripts-cloudflare luci-app-ddns luci-i18
 # FCC智能体 (FCC)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-fcc luci-i18n-fcc-zh-cn"
 
+# fileassistant文件助手 (fileassistant)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-fileassistant luci-i18n-fileassistant-zh-cn"
+
 #LED指示灯控制 (ledcontrol)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-ledcontrol luci-i18n-ledcontrol-zh-cn"
 
