@@ -34,7 +34,6 @@ PACKAGES="$PACKAGES -wpad-basic-mbedtls -wpad-mbedtls -wpad-openssl wpad-mesh-op
 PACKAGES="$PACKAGES kmod-nft-socket kmod-nft-tproxy"
 PACKAGES="$PACKAGES tmux"
 PACKAGES="$PACKAGES kmod-br-netfilter"
-PACKAGES="$PACKAGES uhttpd luci-app-uhttpd"
 PACKAGES="$PACKAGES openssh-client-utils"
 
 # [无线驱动]
@@ -52,15 +51,15 @@ PACKAGES="$PACKAGES kmod-phy-aquantia kmod-phy-realtek kmod-phylink kmod-sfp eth
 # [Web 界面]
 PACKAGES="$PACKAGES luci luci-base luci-i18n-base-zh-cn luci-mod-admin-full luci-i18n-firewall-zh-cn"
 PACKAGES="$PACKAGES luci-app-ttyd luci-i18n-ttyd-zh-cn"
-PACKAGES="$PACKAGES luci-app-uhttpd luci-i18n-uhttpd-zh-cn"
+PACKAGES="$PACKAGES uhttpd luci-app-uhttpd luci-i18n-uhttpd-zh-cn"
 
 # [功能插件]
-PACKAGES="$PACKAGES block-mount"
 PACKAGES="$PACKAGES luci-app-upnp luci-i18n-upnp-zh-cn"
 PACKAGES="$PACKAGES luci-app-wol luci-i18n-wol-zh-cn"
 PACKAGES="$PACKAGES luci-app-package-manager luci-i18n-package-manager-zh-cn"
 #PACKAGES="$PACKAGES luci-app-irqbalance luci-i18n-irqbalance-zh-cn"
 #PACKAGES="$PACKAGES luci-app-wifihistory luci-i18n-wifihistory-zh-cn"
+#PACKAGES="$PACKAGES block-mount"
 
 # [gemtek_w1700k-ubi插件]
 if [ "$PROFILE" = "gemtek_w1700k-ubi" ]; then
@@ -300,22 +299,6 @@ PACKAGES="$PACKAGES $CUSTOM_PACKAGES"
 
 echo "$(date '+%Y-%m-%d %H:%M:%S') - 编译包列表:"
 echo "$PACKAGES"
-
-# 若构建 cpufreq，则只复制 cpufreq 相关插件
-if echo "$PACKAGES" | grep -q "luci-app-cpufreq"; then
-    if [ -d "apps" ]; then
-        cp -f apps/cpufreq*.apk apk-merged/ 2>/dev/null || true
-        cp -f apps/luci-app-cpufreq*.apk apk-merged/ 2>/dev/null || true
-        cp -f apps/luci-i18n-cpufreq-zh-cn*.apk apk-merged/ 2>/dev/null || true
-    elif [ -d "../apps" ]; then
-        cp -f ../apps/cpufreq*.apk apk-merged/ 2>/dev/null || true
-        cp -f ../apps/luci-app-cpufreq*.apk apk-merged/ 2>/dev/null || true
-        cp -f ../apps/luci-i18n-cpufreq-zh-cn*.apk apk-merged/ 2>/dev/null || true
-    fi
-    echo "✅ cpufreq 相关插件已复制完成！"
-else
-    echo "⚪️ 未选择 luci-app-cpufreq"
-fi
 
 # ============================================
 # [Docker 插件]
