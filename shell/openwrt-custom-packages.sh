@@ -3,7 +3,7 @@
 # 启用第三方插件时取消对应注释
 
 # adguardhome广告拦截 (adguardhome)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES adguardhome luci-app-adguardhome luci-i18n-adguardhome-zh-cn"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES adguardhome luci-app-adguardhome-plus luci-i18n-adguardhome-plus-zh-cn"
 
 #晶晨宝盒 (amlogic)
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-amlogic luci-i18n-amlogic-zh-cn"
@@ -87,8 +87,8 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-smartnetpilot luci-i18n-smartnetpilot
 # Substore 订阅管理 (substore)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 
-#watchdog看门狗
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES watchdog luci-app-watchdog luci-i18n-watchdog-zh-cn"
+# sysdashboard首页 (sysdashboard)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sysdashboard luci-i18n-sysdashboard-zh-cn"
 
 # tailscaleVPN代理 (tailscale)
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES tailscale luci-app-tailscale luci-i18n-tailscale-zh-cn"
@@ -98,9 +98,6 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-turboacc luci-i18n-turboacc-zh-cn"
 
 # tasks任务管理 (tasks)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tasks luci-i18n-tasks-zh-cn"
-
-# WiFi管理 (Wifimanager)
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-wifimanager luci-i18n-wifimanager-zh-cn"
 
 # Wireguard VPN控制面板 (wireguard)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
