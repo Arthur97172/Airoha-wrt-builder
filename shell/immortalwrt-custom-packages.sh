@@ -38,12 +38,6 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-fcc luci-i18n-fcc-zh-cn"
 # fileassistant文件助手 (fileassistant)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-fileassistant luci-i18n-fileassistant-zh-cn"
 
-#LED指示灯控制 (ledcontrol)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-ledcontrol luci-i18n-ledcontrol-zh-cn"
-
-# lucky内网穿透 (lucky)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES lucky luci-app-lucky luci-i18n-lucky-zh-cn"
-
 # meshassistant MESH助手(meshassistant)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-meshassistant luci-i18n-meshassistant-zh-cn"
 
@@ -51,7 +45,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-meshassistant luci-i18n-meshassistant
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES mosdns luci-app-mosdns luci-i18n-mosdns-zh-cn"
 
 # nikki代理面板 (nikki)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES nikki luci-app-nikki luci-i18n-nikki-zh-cn"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES nikki luci-app-nikki luci-i18n-nikki-zh-cn"
 
 # Online-upgrade在线升级 (online-upgrade)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-online-upgrade luci-i18n-online-upgrade-zh-cn"
@@ -75,9 +69,6 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES sing-box chinadns-ng geoview shadowsocksr-libe
 # rtp2httpd流媒体转发 (rtp2httpd)
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES rtp2httpd luci-app-rtp2httpd luci-i18n-rtp2httpd-zh-cn"
 
-# run插件安装工具 (run)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-run"
-
 #samb文件共享
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-samba4 luci-i18n-samba4-zh-cn"
 
@@ -91,13 +82,16 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-sysdashboard luci-i18n-sysdashboard-zh-cn"
 
 # tailscaleVPN代理 (tailscale)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES tailscale luci-app-tailscale luci-i18n-tailscale-zh-cn"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tailscale luci-i18n-tailscale-zh-cn"
 
 # turboacc网络加速(turboacc)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-turboacc luci-i18n-turboacc-zh-cn"
 
 # tasks任务管理 (tasks)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tasks luci-i18n-tasks-zh-cn"
+
+# wifimgr WiFi管家 (wifimgr)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-wifimgr luci-i18n-wifimgr-zh-cn"
 
 # Wireguard VPN控制面板 (wireguard)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
